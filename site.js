@@ -24,4 +24,5 @@
     applyFilters();
   }));
   search.addEventListener('input', applyFilters);
+  applyFilters();
 })();

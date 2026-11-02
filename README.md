@@ -2,7 +2,7 @@
 
 Personal GitHub Pages website for Shuo Li Liu.
 
-Research focus: **Decision Theory, Stochastic Choice, Expected Utility**.
+Research focus: **decision theory: knightian uncertainty, Preference alignment, stochastic choice, Foundations for agentic risk and insurance**.
 
 The site contains a CV download and source-linked research records with abstracts or clearly labeled summaries. The Education wording in the PDF is preserved from the author-provided CV.
 
@@ -16,7 +16,7 @@ All paper abstracts and publications remain attributable to their respective aut
 
 ## Homepage design
 
-A typography-led homepage featuring three compact research formulations with expandable scope notes, followed by the 12 research records, topic filters, search, abstracts, and CV. Main formulas are native HTML and remain readable without JavaScript or a math CDN. Existing abstract mathematics uses MathJax.
+A typography-led homepage featuring three compact research formulations with expandable scope notes, followed by the 13 research records, topic filters, search, abstracts, and CV. Main formulas are native HTML and remain readable without JavaScript or a math CDN. Existing abstract mathematics uses MathJax.
 
 ADM is stated as an ordinal linear-representation result under exact translated-band demand. The Savage display states unavoidable dominance violation under the full-domain, real-interval and stated set-theoretic assumptions; the QEU display is shorthand for the strictly quasiconcave representation described in its scope note. ADM and QEU are labeled working research.
 
@@ -31,3 +31,7 @@ The result headlines use native MathML for proper subscripts, quantifiers, prefe
 The name appears as an 18px masthead. ADM uses the manuscript’s asset-indexed demand correspondence, written Dₙ, with primes marking the improved payoff environment. The Savage headline displays P1–P6 implying existence of a dominance violation; its scope note states the full-domain assumptions and V=L for uncountable state spaces.
 
 The layout takes visual direction from Plain (https://plain-template.framer.website/), implemented with original static HTML/CSS. A warm neutral background, one sans-serif text family, native mathematics, and a shared left-label/right-content grid establish the hierarchy. Paper titles and years remain visible; coauthors appear for collaborative work. Scope notes, status, links, and abstracts expand through Details. Full English axiom names wrap naturally.
+
+## Agentic risk and insurance research
+
+The [research page](agentic-risk-insurance.html) introduces the v12 AI insurance research draft, its conditional theoretical results, and clearly labeled numerical illustrations. The PDF is a research draft dated 1 November 2026. The page makes no empirical pricing, regulatory-capital, or peer-reviewed-publication claim.

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundations for Agentic Risk, Actuarial Science, and Insurance | Shuo Li Liu</title><meta name="description" content="Decision theory under uncertainty connects AI evaluation, actuarial loss modeling, insurance pricing, and collective safety finance. Research and results from the v12 AI insurance draft.">
+<link rel="canonical" href="https://sl6928.mycpanel.princeton.edu/agentic-risk-insurance.html"><meta property="og:type" content="article"><meta property="og:title" content="Foundations for Agentic Risk, Actuarial Science, and Insurance"><meta property="og:description" content="Decision theory under uncertainty connects AI evaluation, actuarial loss modeling, insurance pricing, and collective safety finance. Research and results from the v12 AI insurance draft."><meta property="og:url" content="https://sl6928.mycpanel.princeton.edu/agentic-risk-insurance.html">
+<link rel="stylesheet" href="site.css?v=c1d5e99f"><link rel="stylesheet" href="agentic-risk.css?v=20261102"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Foundations for Agentic Risk, Actuarial Science, and Insurance", "url": "https://sl6928.mycpanel.princeton.edu/agentic-risk-insurance.html", "description": "Decision theory under uncertainty connects AI evaluation, actuarial loss modeling, insurance pricing, and collective safety finance. Research and results from the v12 AI insurance draft.", "dateModified": "2026-11-02", "citation": {"@type": "CreativeWork", "name": "Tail-Risk Pricing and Collective AI Safety: Insurance under Dependence Ambiguity", "url": "https://sl6928.mycpanel.princeton.edu/tail-risk-pricing-ai-insurance-v12.pdf", "version": "12", "dateCreated": "2026-11-01", "genre": "Research draft"}}</script></head>
+<body class="risk-page risk-personal"><a class="skip-link" href="#main">Skip to content</a><header class="site-header wrap risk-header"><a class="wordmark" href="index.html">Shuo Li Liu</a><nav aria-label="Main navigation"><a href="index.html#research">Research</a><a href="agentic-risk-insurance.html" aria-current="page">Risk &amp; insurance</a><a href="Shuo_Li_Liu_CV.pdf">CV</a><a href="mailto:shuoliliu@princeton.edu">Email</a></nav></header>
+<main id="main" class="wrap risk-main"><div class="risk-hero"><p class="risk-kicker">RESEARCH PROGRAMME · DECISION THEORY UNDER UNCERTAINTY</p><h1>Foundations for Agentic Risk, Actuarial Science, and Insurance</h1><p class="risk-deck">My research in decision theory under uncertainty asks what evidence supports a decision, how risk should be evaluated, and when shared safety can be financed. This page develops the connection to agentic systems, actuarial science, and insurance.</p></div>
+<nav class="risk-toc" aria-label="On this page"><a href="#foundations">Foundations</a><a href="#paper">Paper</a><a href="#results">Results</a><a href="#illustration">Example</a><a href="#scope">Scope</a><a href="#agenda">Research programme</a></nav>
+
+<section class="risk-section" id="foundations" aria-labelledby="foundations-title">
+  <h2 id="foundations-title">From evaluation to insurance</h2>
+  <div class="risk-prose">
+    <p>AI evaluations provide evidence about a system in a particular setting. Insurance requires a further account of what can be lost, which losses a contract covers, and how claims may arrive together. A shared model, update, tool, or service can expose many users to the same failure.</p>
+    <p>Decision theory under uncertainty supplies a foundation for this transition: state the admissible loss models, the evidence supporting them, and the preferences or constraints governing a decision. Knightian uncertainty enters when the evidence supports several probability models without identifying one trusted law.</p>
+    <dl class="risk-foundations">
+      <div><dt>Agentic risk</dt><dd>Which failures can arise across actions, environments, and shared dependencies? What connects evaluation evidence to deployment?</dd></div>
+      <div><dt>Actuarial science</dt><dd>How do those failures translate into covered loss frequency, severity, dependence, and aggregate exposure?</dd></div>
+      <div><dt>Insurance economics</dt><dd>How do premiums and contract terms affect participation, prevention incentives, and the funding of shared safety?</dd></div>
+    </dl>
+    <p>This programme connects those questions through explicit assumptions. Its current insurance paper develops a theoretical model of dependence, pricing, and collective funding.</p>
+  </div>
+</section>
+
+<section class="risk-section" id="paper" aria-labelledby="paper-title">
+  <h2 id="paper-title">The AI insurance paper</h2>
+  <div class="risk-prose">
+    <p class="risk-status">Research draft · version 12 · 1 November 2026</p>
+    <h3 class="risk-paper-title">Tail-Risk Pricing and Collective AI Safety: Insurance under Dependence Ambiguity</h3>
+    <p>Can greater concern about catastrophic AI losses weaken the insurance incentives for collective safety? The paper holds individual loss frequencies fixed and varies dependence, the uncertainty surrounding it, and the insurer’s treatment of tail losses.</p>
+    <p>In the benchmark, losses either diversify across a large pool or arise through a common regime. Its probability is known only to lie within an interval. Insurers price a bounded liability using a worst-case mean–expected-shortfall criterion; customers decide whether coverage is worth its price.</p>
+    <a class="risk-download" href="tail-risk-pricing-ai-insurance-v12.pdf">Read the paper <span aria-hidden="true">↗</span><span class="risk-file">PDF · 55 pages</span></a>
+  </div>
+</section>
+
+<section class="risk-section" id="results" aria-labelledby="results-title">
+  <h2 id="results-title">Main results</h2>
+  <div class="risk-prose risk-results">
+    <article>
+      <p class="risk-result-number">01 / Demand</p>
+      <h3>A larger saving per policy can generate less total value.</h3>
+      <p>Putting more weight on a fixed tail statistic increases the premium saving from a control on each insured exposure. It also makes insurance more expensive. If coverage contracts enough, the control’s total insurance-market value falls. The continuous-demand model allows this reversal while both the original and improved markets remain active.</p>
+      <p class="risk-source">Propositions 5–6 · §§5.1–5.2</p>
+    </article>
+    <article>
+      <p class="risk-result-number">02 / Tail focus</p>
+      <h3>Extreme-tail pricing can stop distinguishing a risk reduction.</h3>
+      <p>Increasing the expected-shortfall confidence level changes which losses the price criterion distinguishes. For bounded loss models with a common mean, if a control lowers robust expected shortfall but leaves the same largest admitted payout possible, its market value tends to zero as the assessed tail becomes extreme. Under the stated demand condition, insurance remains active throughout.</p>
+      <p class="risk-source">Proposition 7 · §5.4</p>
+    </article>
+    <article>
+      <p class="risk-result-number">03 / Investment</p>
+      <h3>Optimal safety effort can rise, then drop to zero.</h3>
+      <p>In the common-regime model, suppose every finite effort leaves positive residual common risk and effort costs grow without bound. Sufficiently extreme tail focus then makes zero effort optimal for collective insurance-market surplus. With exponential risk reduction and linear cost, optimal positive effort rises as the tail narrows, then is abandoned when cost exhausts its gain.</p>
+      <p>Eliminating common risk at a sufficiently low finite cost is a countercase. The result concerns the insurance channel; it does not value uninsured harm or establish a decentralized investment equilibrium.</p>
+      <p class="risk-source">Propositions 8–9 · §5.6</p>
+    </article>
+    <article>
+      <p class="risk-result-number">04 / Funding</p>
+      <h3>A valuable control need not fund itself.</h3>
+      <p>With publicly known benefits, sequential commitments and credible cancellation can fund a beneficial intervention. With private benefits, the paper derives an exact funding bound under dominant-strategy truthfulness, voluntary participation relative to no project, and efficient project selection at every type profile.</p>
+      <p>Bundling insurance and project payments does not remove that bound if both allocations must remain efficient. A self-financing unanimity rule is possible, but can reject projects with positive aggregate gains.</p>
+      <p class="risk-source">Propositions 3, 10–12 · §§4, 6</p>
+    </article>
+  </div>
+</section>
+
+<section class="risk-section" id="illustration" aria-labelledby="illustration-title">
+  <h2 id="illustration-title">A constructed example</h2>
+  <div class="risk-prose">
+    <p>Section 10 illustrates how the same control can cover its cost at one tail-risk weight and fail to do so at another. These are model calculations in normalized units, not market estimates.</p>
+    <div class="risk-table-scroll" tabindex="0" role="region" aria-label="Illustrative insurance prices and collective gains">
+      <table>
+        <caption>Same control, different weight on tail risk</caption>
+        <thead><tr><th scope="col">Tail weight λ</th><th scope="col">Original quote</th><th scope="col">Improved quote</th><th scope="col">Total market gain</th><th scope="col">Control cost</th></tr></thead>
+        <tbody><tr><th scope="row">0.15</th><td>0.1670</td><td>0.0788</td><td><strong>6.12</strong></td><td>3.00</td></tr>
+        <tr><th scope="row">0.30</th><td>0.3140</td><td>0.1376</td><td><strong>0.24</strong></td><td>3.00</td></tr></tbody>
+      </table>
+    </div>
+    <p class="risk-note">Parameters: marginal loss frequency p = 0.02; expected-shortfall confidence α = 0.99; dependence bound reduced from 0.90 to 0.20; 100 associations, each with willingness to pay 0.14. One unit is the maximum insured loss per unit exposure mass. At both displayed weights, the original quote exceeds willingness to pay; the improved market is active.</p>
+    <p>At λ = 0.15, each association gains 0.0612. Contributions of 0.03 each cover the cost of 3 and leave a positive gain for every participant. At λ = 0.30, aggregate gains of 0.24 cannot cover that same cost.</p>
+  </div>
+</section>
+
+<section class="risk-section" id="scope" aria-labelledby="scope-title">
+  <h2 id="scope-title">What the results establish</h2>
+  <div class="risk-prose">
+    <p>The analysis separates <strong>risk reduction, generated market value, its distribution, and the amount a mechanism can collect</strong>. These quantities need not move together. Wider dependence ambiguity can also reduce the value of a fixed physical intervention without changing the true initial risk.</p>
+    <p>The model prices a specified, bounded insured layer. Its premiums compensate stipulated risk-bearing preferences; they are not actuarially fair expected-loss prices or statutory capital requirements. Bounded coverage does not imply bounded total harm. The results do not measure the total social value of AI safety or establish a general case against prudent underwriting.</p>
+    <p>Appendices examine finite pools, provider pricing, and the distribution of gains. In particular, taking a large-pool limit before an extreme-tail limit can change the answer. Proofs are accompanied by numerical checks described in the manuscript; those checks are not empirical calibration.</p>
+  </div>
+</section>
+
+<section class="risk-section" id="agenda" aria-labelledby="agenda-title">
+  <h2 id="agenda-title">Research programme</h2>
+  <div class="risk-prose">
+    <p>The next questions concern the evidence and institutions needed to use this foundation in practice:</p>
+    <ul class="risk-agenda">
+      <li><strong>Evidence and admissible models.</strong> Determine when evaluation results justify narrowing a loss-model set, and which deployment assumptions remain necessary.</li>
+      <li><strong>Shared exposure.</strong> Map model versions, tools, and common services to joint insured losses. Group observations by failure episode rather than treating every affected user as an independent event.</li>
+      <li><strong>Contracts and incentives.</strong> Study how limits, exclusions, monitoring, and verifiable controls affect insurance demand and the financing of prevention.</li>
+      <li><strong>Preference alignment.</strong> Examine whose losses and preferences a risk criterion represents, and how collective decisions account for heterogeneous interests.</li>
+    </ul>
+    <p>These are research directions. Estimating premiums or control effectiveness requires contract definitions, exposure data, verifiable interventions, and evidence about willingness to pay.</p>
+    <p class="risk-related">Related work: <a href="https://openreview.net/forum?id=L89pUs9uQP">Behavior-Only Deployment Certification Requires Bridge Assumptions</a> and <a href="https://openreview.net/forum?id=ydSgbL5xvC">Model Collapse Despite Ground-Truth Verification</a>.</p>
+  </div>
+</section>
+<div class="risk-contact">For research discussion: <a href="mailto:shuoliliu@princeton.edu">shuoliliu@princeton.edu</a><p>Page updated 2 November 2026.</p></div></main><footer class="site-footer wrap risk-footer"><span>Shuo Li Liu · Research</span><a href="https://agentnorm.tech/agentic-risk-insurance.html">This programme at AgentNorm ↗</a></footer></body></html>

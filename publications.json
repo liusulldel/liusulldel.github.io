@@ -71,6 +71,20 @@
     "abstract_source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5356990"
   },
   {
+    "id": "ai-insurance",
+    "title": "Tail-Risk Pricing and Collective AI Safety: Insurance under Dependence Ambiguity",
+    "authors": [],
+    "year": 2026,
+    "venue": "Research draft · version 12 · 1 November 2026",
+    "status": "Research draft",
+    "category": "AI & agentic risk",
+    "url": "agentic-risk-insurance.html",
+    "pdf_url": "tail-risk-pricing-ai-insurance-v12.pdf",
+    "abstract": "The paper studies insurance with known marginal loss frequencies and ambiguous dependence. It shows how demand, tail pricing, and private information can limit the insurance-market value and funding of collective safety, even when a control reduces risk.",
+    "abstract_kind": "Summary",
+    "abstract_source": "tail-risk-pricing-ai-insurance-v12.pdf"
+  },
+  {
     "id": "behavior-only-certification",
     "title": "Behavior-Only Deployment Certification Requires Bridge Assumptions",
     "authors": [
