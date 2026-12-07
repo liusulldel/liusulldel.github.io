@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sl6928.mycpanel.princeton.edu/sitemap.xml
