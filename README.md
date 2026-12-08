@@ -1,6 +1,6 @@
 # Shuo Li Liu — academic website
 
-Personal GitHub Pages website for Shuo Li Liu.
+Shuo Li Liu’s [academic homepage on GitHub Pages](https://liusulldel.github.io/).
 
 Research focus: **decision theory: knightian uncertainty, Preference alignment, stochastic choice, Foundations for agentic risk and insurance**.
 
@@ -22,7 +22,7 @@ ADM is stated as an ordinal linear-representation result under exact translated-
 
 ## Princeton mirror
 
-Public site: https://sl6928.mycpanel.princeton.edu/ . The same static files can be served from the cPanel public web directory. Upload only the site files; preserve existing subdirectories and server configuration. No build step is required.
+The [Princeton mirror](https://sl6928.mycpanel.princeton.edu/) serves the same homepage, research page, and assets. Each host has its own `robots.txt` and `sitemap.xml`. The Princeton sitemap lists both its homepage and `agentic-risk-insurance.html`. When syncing the public files to cPanel, preserve its sitemap, robots file, existing subdirectories, and server configuration.
 
 The compact revision emphasizes decision theory, stochastic choice, and expected utility, links the official Princeton Economics graduate directory, and retains only the 2025 regret-theory paper from the regret series.
 
