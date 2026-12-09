@@ -14,6 +14,20 @@ No build step is required. `index.html`, `site.css`, `site.js`, the CV PDF, and 
 
 All paper abstracts and publications remain attributable to their respective authors and linked sources. No publication status should be inferred beyond the labels displayed on the site.
 
+## Updating the two homepages
+
+| Change | Files to edit |
+| --- | --- |
+| Homepage text, navigation, or link placement | `index.html` |
+| A paper title, author, status, link, or abstract | The paper’s entry in `index.html` and its matching record in `publications.json`. The homepage displays the HTML directly. |
+| Research programme text or a paper download | `agentic-risk-insurance.html` and the relevant PDF. Update the download links wherever the filename changes. |
+| CV | Replace `Shuo_Li_Liu_CV.pdf` under the same name. |
+| Layout or interaction | `site.css` for shared styles, `agentic-risk.css` for programme styles, and `site.js` for the publication filters and search. |
+
+The agentic risk programme is linked from its paper in the Research list. To update both sites, commit the changed public files to [the GitHub Pages repository on `main`](https://github.com/liusulldel/liusulldel.github.io/tree/main). Sign in to the [Princeton hosting dashboard](https://cpanel.princeton.edu/dashboard/) with your NetID, open File Manager, and upload the same changed public files to `public_html/`. For a homepage wording or link change, the only web file to upload is `index.html`.
+
+After publishing, open the [GitHub homepage](https://liusulldel.github.io/) and the [Princeton homepage](https://sl6928.mycpanel.princeton.edu/) and follow the changed links. Keep the homepage canonical link pointing to `/` on both hosts and preserve each host’s sitemap, robots file, and Google verification files.
+
 ## Homepage design
 
 A typography-led homepage featuring three compact research formulations with expandable scope notes, followed by the 13 research records, topic filters, search, abstracts, and CV. Main formulas are native HTML and remain readable without JavaScript or a math CDN. Existing abstract mathematics uses MathJax.
